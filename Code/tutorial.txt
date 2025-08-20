@@ -1,0 +1,3 @@
+chạy trên cmd :
+docker pull namleky/firedetect:latest
+docker run namleky/firedetect:latest
